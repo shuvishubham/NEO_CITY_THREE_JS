@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+What happens when you ask AI to build a game like GTA?
 
-## Getting Started
+I gave Claude Code one ambitious challenge: build an open-world game inspired by GTA, completely from scratch.
 
-First, run the development server:
+The result? **NEO CITY** — a voxel-based open-world city with buildings, roads, a playable character, drivable vehicles, and more.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+In this experiment, I used AI coding tools to see how far AI can go in building an actual playable game.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Instead of just generating code or a basic application, I wanted to see whether AI could create something that feels like a real open-world gaming experience.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🚀 **WHAT I BUILT:**
+- A futuristic voxel-based open-world city
+- A fully explorable 3D environment
+- A playable third-person character
+- Drivable vehicles
+- An interactive game environment
+- A futuristic game menu and UI
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🤖 **AI TOOL:** Claude Code
 
-## Learn More
+🎮 **PROJECT:** NEO CITY
 
-To learn more about Next.js, take a look at the following resources:
+The big question is: Can AI actually build something that feels like GTA?
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Watch until the end to see what AI managed to create!
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+If you enjoyed this experiment, subscribe to **Web3Mantra** for more AI experiments, futuristic projects, and crazy tech builds.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+#AI #ClaudeCode #GTA #GameDevelopment #AIGame
